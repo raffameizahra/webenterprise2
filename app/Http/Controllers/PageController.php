@@ -6,9 +6,10 @@ use Illuminate\Http\Request;
 
 class PageController extends Controller
 {
-    public function home()
+    public function home() 
     {
-        return view('pages.home');
+        return view('pages.home', [
+            'logo' => 'images/logo-inaklug.png']);
     }
 
     public function about()

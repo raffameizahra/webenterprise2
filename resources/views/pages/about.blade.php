@@ -9,7 +9,7 @@
         position: relative;
         height: 550px;
         overflow: hidden;
-        background: url('{{ asset('images/tentangkami.jpeg') }}') center/cover no-repeat;
+        background: url('{{ asset('images/tentengkami.png') }}') center/cover no-repeat;
     }
 
     .about-hero .hero-overlay {

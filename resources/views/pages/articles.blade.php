@@ -8,7 +8,7 @@
         position: relative;
         height: 550px;
         overflow: hidden;
-        background: url('{{ asset('images/banerartikel.png') }}') center/cover no-repeat;
+        background: url('{{ asset('images/banerartikel.jpeg') }}') center/cover no-repeat;
     }
 
     .article-hero .hero-overlay {
@@ -231,14 +231,14 @@
 <!-- Articles Section -->
 <section class="articles-section">
     <div class="article-card">
-        <img src="{{ asset('images/tupai.png') }}" alt="Artikel 1">
+        <img src="{{ asset('images/korona.png') }}" alt="Artikel 1">
         <div class="content">
             <h3>Penting! Cara Mudah agar Bisa Kuliah di Luar Negeri dengan Beasiswa</h3>
         </div>
     </div>
 
     <div class="article-card">
-        <img src="{{ asset('images/becak.png') }}" alt="Artikel 2">
+        <img src="{{ asset('images/htw.png') }}" alt="Artikel 2">
         <div class="content">
             <h3>Penting! Cara Mudah agar Bisa Kuliah di Luar Negeri dengan Beasiswa</h3>
         </div>
@@ -249,10 +249,10 @@
 
 <!-- Articles New -->
 <section class="artikel-terbaru">
-    <h2>ARTIKEL TERBARU</h2>
+    <h2>Mitra Kami</h2>
 
     <div class="artikel-item">
-        <img src="{{ asset('images/artikelbaru-1.png') }}" alt="Artikel">
+        <img src="{{ asset('images/hubungikami.jpg') }}" alt="Artikel">
         <div class="info">
             <h3>Penting! Cara Mudah agar Bisa Kuliah di Luar Negeri dengan Beasiswa</h3>
             <p>Selasa, 18 Feb 2020 12:01 WIB</p>
@@ -260,7 +260,7 @@
     </div>
 
     <div class="artikel-item">
-        <img src="{{ asset('images/artikelbaru-2.png') }}" alt="Artikel">
+        <img src="{{ asset('images/artikel2.jpg') }}" alt="Artikel">
         <div class="info">
             <h3>Penting! Cara Mudah agar Bisa Kuliah di Luar Negeri dengan Beasiswa</h3>
             <p>Selasa, 18 Feb 2020 12:01 WIB</p>
@@ -268,7 +268,7 @@
     </div>
 
     <div class="artikel-item">
-        <img src="{{ asset('images/artikelbaru-3.png') }}" alt="Artikel">
+        <img src="{{ asset('images/artikel3.jpg') }}" alt="Artikel">
         <div class="info">
             <h3>Penting! Cara Mudah agar Bisa Kuliah di Luar Negeri dengan Beasiswa</h3>
             <p>Selasa, 18 Feb 2020 12:01 WIB</p>
@@ -276,7 +276,7 @@
     </div>
 
     <div class="artikel-item">
-        <img src="{{ asset('images/artikelbaru-4.png') }}" alt="Artikel">
+        <img src="{{ asset('images/artikel4.jpg') }}" alt="Artikel">
         <div class="info">
             <h3>Penting! Cara Mudah agar Bisa Kuliah di Luar Negeri dengan Beasiswa</h3>
             <p>Selasa, 18 Feb 2020 12:01 WIB</p>
@@ -284,7 +284,7 @@
     </div>
 
     <div class="artikel-item">
-        <img src="{{ asset('images/artikelbaru-5.png') }}" alt="Artikel">
+        <img src="{{ asset('images/layanan.jpg') }}" alt="Artikel">
         <div class="info">
             <h3>Penting! Cara Mudah agar Bisa Kuliah di Luar Negeri dengan Beasiswa</h3>
             <p>Selasa, 18 Feb 2020 12:01 WIB</p>

@@ -2,38 +2,69 @@
 @tailwind components;
 @tailwind utilities;
 
+/* ---------------------------------------------
+    🌟 Global Styles (tanpa @apply di tag body)
+--------------------------------------------- */
+html,
+body {
+    height: 100%;
+    background-color: #f9fafb; /* bg-gray-50 */
+    color: #1f2937; /* text-gray-800 */
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    font-family: "Inter", "Poppins", sans-serif;
+}
 
-/* Custom styles to match prototype feel */
-html, body { height: 100%; }
-body { @apply bg-gray-50 text-gray-800 antialiased; }
-
-
-/* Example hero overlay */
+/* ---------------------------------------------
+    🎨 Hero Background Gradient
+--------------------------------------------- */
 .hero-bg {
-background-image: linear-gradient(90deg, rgba(37,99,235,0.08), rgba(14,165,164,0.06));
+    background-image: linear-gradient(
+        90deg,
+        rgba(37, 99, 235, 0.08),
+        rgba(14, 165, 164, 0.06)
+    );
 }
 
-
-/* Animated underline for nav */
+/* ---------------------------------------------
+    ✨ Navbar Animated Underline
+--------------------------------------------- */
 .nav-underline {
-position: relative;
+    position: relative;
 }
+
 .nav-underline::after {
-content: '';
-position: absolute;
-left: 0;
-bottom: -6px;
-height: 3px;
-width: 0;
-background: linear-gradient(90deg,#2563eb,#0ea5a4);
-transition: width .28s ease;
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -6px;
+    height: 3px;
+    width: 0;
+    background: linear-gradient(90deg, #2563eb, #0ea5a4);
+    transition: width 0.28s ease;
 }
-.nav-underline:hover::after{ width:100%; }
 
+.nav-underline:hover::after {
+    width: 100%;
+}
 
-/* subtle card shadow */
-.card { @apply bg-white rounded-2xl shadow-md overflow-hidden; }
+/* ---------------------------------------------
+    🧱 Card Styling
+--------------------------------------------- */
+.card {
+    background-color: #ffffff; /* bg-white */
+    border-radius: 1rem; /* rounded-2xl */
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1); /* shadow-md */
+    overflow: hidden;
+}
 
-
-/* small helper */
-.container-max { max-width: 1100px; margin-left: auto; margin-right: auto; padding-left: 1rem; padding-right:1rem; }
+/* ---------------------------------------------
+    📦 Container Helper
+--------------------------------------------- */
+.container-max {
+    max-width: 1100px;
+    margin-left: auto;
+    margin-right: auto;
+    padding-left: 1rem;
+    padding-right: 1rem;
+}

@@ -43,35 +43,23 @@
 
     /* ✅ Logo dengan garis bawah */
     .logo {
-        font-size: 55px;
+        font-size: 30px;
         font-weight: 500;
         color: white;
         text-decoration: none;
         position: absolute;
-        left: 140px;
-        top: 5px;
+        left: 120px;
+        top: 30px;
         letter-spacing: 2px;
     }
 
-    .logo::before {
-    content: '';
-    position: absolute;
-    top: 23px;
-    left: 1em; /* Mulai dari awal huruf "l" */
-    width: 1.1em; /* Panjang sampai akhir huruf "g" */
-    height: 2px;
-    background-color: white;
+    .logo-img {
+        height: 45px;
+        width: auto;
+        object-fit: contain;
+        vertical-align: middle;
     }
 
-    .logo::after {
-        content: '';
-        position: absolute;
-        bottom: 12px;
-        left: 0;
-        width: 70%;
-        height: 2px;
-        background-color: white;
-    }
 
     /* ✅ Menu navigasi */
     .nav-menu {
@@ -769,7 +757,11 @@
 <!-- 🔹 Navbar -->
 <nav class="navbar">
     <div class="navbar-container">
-        <a href="{{ route('home') }}" class="logo">klug</a>
+        <a href="{{ route('home') }}" class="logo">
+            <img src="{{ asset($logo ?? 'images/logo-inaklug.png') }}" alt="Logo Inaklug" class="logo-img">
+            <span>Inaklug</span>
+        </a>
+
 
         <ul class="nav-menu">
             <li><a href="{{ route('home') }}" class="{{ request()->routeIs('home') ? 'active' : '' }}">Home</a></li>
@@ -798,7 +790,6 @@
     <!-- 🦶 Footer -->
     <footer class="footer">
         <p>Copyright © 2020 - Inaklug Indonesia | 
-        <a href="#">Hak cipta dilindungi undang-undang By - Ryno</a></p>
     </footer>
 
     @stack('scripts')
